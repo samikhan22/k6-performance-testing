@@ -1,0 +1,41 @@
+# k6 test results and outputs
+results/
+*.json
+*.html
+*.csv
+
+# Environment files with sensitive data
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node modules (if any)
+node_modules/
+
+# JWT tokens and sensitive data
+*token*
+*auth*
+*secret*
